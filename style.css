@@ -3,7 +3,7 @@
   --body-bg: #fafafa;
   --element-bg: #fff;
   --text-color: #111517;
--o-transition-duration: 0.4s ;
+--transition-duration: 0.4s ;
 
 }
 
@@ -200,10 +200,7 @@ margin-bottom: 48px;
   border-radius: 5px;
   background-color: var(--element-bg);
   color: var(--text-color);
-box-shadow: 0px 2px 9px rgba(0, 0, 0.6);
-
-
-
+box-shadow: 0px 2px 9px rgba(0, 0, 0.06);
 }
 
 .filters-region-select {
@@ -213,7 +210,7 @@ border: 0;
 border-radius: 5px;
 background-color: var(--element-bg);
   color: var(--text-color);
-box-shadow: 0px 2px 9px rgba(0, 0, 0.6);
+box-shadow: 0px 2px 9px rgba(0, 0, 0.06);
 }
 
 
